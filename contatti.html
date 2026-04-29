@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contattami per collaborazioni o informazioni sui miei servizi.">
+    <title>Contatti | Portfolio Nicolo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">Portfolio</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="bio.html">Bio</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contatti.html" class="active">Contatti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Contattami</h1>
+            <p>Se hai domande o vuoi propormi una collaborazione, compila il form sottostante.</p>
+            
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required placeholder="Il tuo nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="la-tua@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Oggetto:</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Oggetto del messaggio">
+                </div>
+                <div class="form-group">
+                    <label for="message">Messaggio:</label>
+                    <textarea id="message" name="message" required placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                </div>
+                <button type="submit" class="btn">Invia Messaggio</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="bio.html">Bio</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contatti.html">Contatti</a></li>
+                </ul>
+            </nav>
+            <p>&copy; 2026 Nicolo. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

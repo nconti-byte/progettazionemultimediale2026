@@ -1,0 +1,7 @@
+# Project Rules
+
+- Use semantic HTML5 tags (header, main, footer, section, article, nav).
+- Maintain responsive design from 375px up to 1980px.
+- Keep CSS organized in `css/style.css`.
+- Ensure all pages have proper SEO meta tags.
+- Navigation must be consistent across all pages.
